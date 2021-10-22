@@ -1,8 +1,7 @@
-* Valmistautuminen (viikkoja) 
+* Valmistautuminen
   * Maalialueen tiedustelu OSINT, mahdollisuuksien (hyökkäysvektorien) tunnistaminen ja luettelointi
-    * tietojen etsiminen google, dnsdumpster, shodan, hankintailmoitukset
-  * Toteutetaan passiivisen kyberin keinoin, voidaan tukea "ei-kyber" tiedustelulla
-    * social engineering
+    * tietojen etsiminen google, dnsdumpster, shodan, hankintailmoitukset, rekrytointi-ilmoitukset
+    * Toteutetaan passiivisen kyberin keinoin, voidaan tukea "ei-kyber" tiedustelulla, social engineering
   * Perustetaan operaatioyksikkö: tarvittava osaaminen ja välineet, rekryäminen ja hankinnat
 * Siirtyminen kohdealueelle, operaation perustaminen  (viikkoja, kuukausia)
   * Tarvittavan infrastruktuurin rakentaminen
