@@ -1,4 +1,4 @@
-# Itroduction
+# Introduction
 
 # Cyber attack phases, tactics and technologies.
 
