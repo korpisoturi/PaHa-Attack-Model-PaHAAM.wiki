@@ -20,7 +20,7 @@
 
 # Hacker techniques
 
-## Net services
+## Web enumeration and exploit
 
 [88 Kerberos](Kerberos-(88,-749))
 
@@ -34,7 +34,13 @@
 
 ## Brute force and password sparaying
 
-## Web services
+## Web services fuzzing and exploit
+
+## Tokens and cookies
+
+## Injections
+
+## Buffer overflow
 
 ## Password and hash cracking
 
@@ -44,15 +50,11 @@
 
 ## Reverse shell
 
-## Injections
+## Pivoting
 
 ## Port forwarding
 
-## Tokens and coocies
-
 ## Evasion and ofbuscation
-
-## Buffer overflow
 
 ## Forensics
 
