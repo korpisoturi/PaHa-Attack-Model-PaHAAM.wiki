@@ -20,9 +20,9 @@
 
 # Hacker techniques
 
-##Enumeration
+## Enumeration
 
-[Windows enumeration](../Windows-enumeration)
+[Windows enumeration](/Windows-enumeration)
 
 ## Brute force and password sparayinng
 
@@ -31,6 +31,8 @@
 ## Password and hash cracking
 
 ## File transfer
+
+[File transfer](/File-transfer)
 
 ## Reverse shell
 
