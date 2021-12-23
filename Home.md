@@ -22,7 +22,7 @@
 
 ## Enumeration
 
-[Windows enumeration](/Windows-enumeration)
+[Windows enumeration](Windows-enumeration)
 
 ## Brute force and password sparayinng
 
@@ -32,7 +32,7 @@
 
 ## File transfer
 
-[File transfer](/File-transfer)
+[File transfer](File-transfer)
 
 ## Reverse shell
 
