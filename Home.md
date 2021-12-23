@@ -20,11 +20,19 @@
 
 # Hacker techniques
 
-## Enumeration
+## Net services
+
+[88 Kerberos](Kerberos-(88,-749))
+
+[389 LDAP](LDAP (389, 636, 3268, 3269))
+
+[445 SMB](SMB-(139,-445))
+
+## Host enumeration
 
 [Windows enumeration](Windows-enumeration)
 
-## Brute force and password sparayinng
+## Brute force and password sparaying
 
 ## Web services
 
