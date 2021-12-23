@@ -20,6 +20,10 @@
 
 # Hacker techniques
 
+##Enumeration
+
+[Windows enumeration](../Windows-enumeration)
+
 ## Brute force and password sparayinng
 
 ## Web services
