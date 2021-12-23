@@ -3,11 +3,11 @@
 
 [Kerberos cheatsheet](https://gist.github.com/TarlogicSecurity/2f221924fef8c14a1d8e29f3cb5c5c4a)
 
-# Tools
-[kerbrute](https://github.com/ropnop/kerbrute)
-
 # Objective
 Find out usernames and credentials. Also check for known vulnerabilities to be exploited.
+
+# Tools
+[kerbrute](https://github.com/ropnop/kerbrute)
 
 # Walkthrough
 
