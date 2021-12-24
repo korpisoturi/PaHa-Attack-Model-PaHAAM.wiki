@@ -9,7 +9,7 @@ Common username: testaaja, user
 
 PaHa
 
-# Cyber attack phases, tactics and technologies.
+# Cyber attack phases & tactics
 
 ## Preparing
 Objective
