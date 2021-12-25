@@ -1,3 +1,4 @@
+Editing PaHa's attack manual
 # Introduction
 This attack manual has been made mainly for HTB boxes. Bases on numerous online writeups and other stuff available on the Internet. 
 
