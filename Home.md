@@ -113,7 +113,11 @@ Other
 
 ## Buffer overflow
 
-## Password and hash cracking
+## Decrypting
+
+### Password and hash cracking
+
+### Decoding
 
 ## Evasion and obfuscation
 
