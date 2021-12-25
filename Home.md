@@ -12,8 +12,8 @@ PaHa
 
 # Cyber attack phases & tactics
 
-## Preparing
-Objective
+## Preparation
+The objective of the preparation is to set the administrative framework for the operation.
 
 Team
 
@@ -23,29 +23,49 @@ Tools
 
 
 ## Deployment
-Objective
+The objective of the deployment is to set the technical framework for the operation.
 
-Connection
+Connection to the target
+
+Software development environment
+
+Testing environment
 
 ## Reconnaissance
-* OSINT
-* Services
+The objective of the reconnaissance is to provide the information needed to carry out the operation.
+
+Open source intelligence (OSINT) 
+
+Technical reconnaissance
 
 ## Penetration
+The objective of the penetration is to gain a foothold for running commands on the target system. 
 
 ## Persistence
+The objective of the persistence is to ensure the survival of the foothold in the target system and to improve its functionality
 
 ## Movement
+The objective of the movement is to make it possible to influence the target component. 
+
 Network
-Credentials
+Users
+
 ## Firing
+The objective of the firing is to affect the target component as desired. 
+
 Files
 Process
 Network
 
 ## After attack
+The objective after the attack an be either:
+* retreat
+* maintain silent persistence
+* take over the target
+* change of frontal responsibility
 
 ## Reporting
+The objective of the reporting is to document the operation and provide the needed information for stakeholders.
 
 # Hacker techniques
 
@@ -61,17 +81,25 @@ Network
 
 [Windows enumeration](Windows-enumeration)
 
+Linux enumeration
+
 ## Brute force and password spraying
 
+Brute force
+
+Password spraying
+
 ## Web services fuzzing and exploit
+
+Directories
+
+Subdomains
+
+Other
 
 ## Tokens and cookies
 
 ## Injections
-
-## Buffer overflow
-
-## Password and hash cracking
 
 ## File transfer
 
@@ -83,7 +111,11 @@ Network
 
 ## Port forwarding
 
-## Evasion and ofbuscation
+## Buffer overflow
+
+## Password and hash cracking
+
+## Evasion and obfuscation
 
 ## Forensics
 
