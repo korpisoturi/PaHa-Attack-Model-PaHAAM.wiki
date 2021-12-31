@@ -9,6 +9,8 @@ Find out usernames and credentials. Also check for known vulnerabilities to be e
 # Tools
 [kerbrute](https://github.com/ropnop/kerbrute)
 
+[impacket](https://github.com/SecureAuthCorp/impacket)
+
 # Walkthrough
 
 ## Enumerate users
