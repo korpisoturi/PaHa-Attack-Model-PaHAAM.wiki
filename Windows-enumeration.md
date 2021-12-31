@@ -9,13 +9,16 @@
 
 # Walkthrough
 
-System
-
 Vulnerabilities
 
+System
+
+Network
+`net view /domain`
+
 User
-* `net user`
-* `net user paha`
+* `net user /domain`
+* `net user username`
 
 Network
 
