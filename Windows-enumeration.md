@@ -14,11 +14,14 @@ Vulnerabilities
 System
 
 Network
-`net view /domain`
+* `net view /domain`
 
-User
+User info
 * `net user /domain`
 * `net user username`
+
+Credentials
+* `cmdkey /list`
 
 Network
 
