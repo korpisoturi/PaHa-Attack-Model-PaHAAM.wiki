@@ -9,7 +9,7 @@ Find out usernames and credentials. Also check for known vulnerabilities to be e
 # Tools
 [kerbrute](https://github.com/ropnop/kerbrute)
 
-[impacket](https://github.com/SecureAuthCorp/impacket)
+[impacket](https://github.com/SecureAuthCorp/impacket), [impacket scripts (kali)](https://www.kali.org/tools/impacket-scripts/)
 
 # Walkthrough
 
