@@ -11,6 +11,8 @@ Find out usernames and credentials. Also check for known vulnerabilities to be e
 
 [impacket](https://github.com/SecureAuthCorp/impacket), [impacket scripts (kali)](https://www.kali.org/tools/impacket-scripts/)
 
+[impacket SecureAuth](https://www.secureauth.com/labs/open-source-tools/impacket/)
+
 # Walkthrough
 
 ## Enumerate users
