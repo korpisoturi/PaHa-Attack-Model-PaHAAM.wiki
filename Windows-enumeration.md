@@ -35,4 +35,4 @@ Connections
 Reconnnaissance
 * bloodhound -u username -p password -d domain.com -ns 10.10.10.179 -c All
 * impacket-secretsdump 'domain/username:password@10.10.10.179'
-
+* ldapsearch -x -h 10.10.10.179 -p 389 -D 'username' -w 'password' -b "dc=domain,dc=com" -s sub 
