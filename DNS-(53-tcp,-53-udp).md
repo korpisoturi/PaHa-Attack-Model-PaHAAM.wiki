@@ -6,6 +6,7 @@ tips. Your computers [host file](https://linuxize.com/post/how-to-edit-your-host
 # Objective
 The main objective is to identify possible subdomain names from the target system. This can be done for example with zone transfer, where attacker takes a copy from the target system DNS database. 
 
+DNS Enumeration is the process of locating all the DNS servers and their corresponding records for an organization.
 
 # Tools
 [DNS Enumeration: Top DNS Recon Tools and Techniques](https://securitytrails.com/blog/dns-enumeration)
