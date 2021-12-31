@@ -13,6 +13,8 @@ DNS Enumeration is the process of locating all the DNS servers and their corresp
 
 [dig and commands](https://phoenixnap.com/kb/linux-dig-command-examples)
 
+[nmap dns enumeration](https://nmap.org/nsedoc/scripts/dns-nsec-enum.html)
+
 # Walkthrough
 dig @10.10.10.179 domain.com
 dig -x 10.10.10.179 @domain.com
