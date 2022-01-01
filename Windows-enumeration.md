@@ -9,6 +9,10 @@
 
 # Walkthrough
 
+Enumeration
+
+[winPEAS](https://github.com/carlospolop/PEASS-ng/tree/master/winPEAS)
+
 Vulnerabilities
 
 System
