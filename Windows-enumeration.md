@@ -39,6 +39,6 @@ Connections
 
 
 Reconnnaissance
-* bloodhound -u username -p password -d domain.com -ns 10.10.10.179 -c All
 * impacket-secretsdump 'domain/username:password@10.10.10.179'
+https://www.ired.team/offensive-security-experiments/active-directory-kerberos-abuse/abusing-active-directory-with-bloodhound-on-kali-linux
 
