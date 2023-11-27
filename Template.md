@@ -1,10 +1,11 @@
-# Description
+### Description
+In this phase...
 
+### Objective
+The objective of the attacker is to
 
-# Objective
+### Activity
+During this phase, attacker may
 
-
-# Tools
-
-
-# Walkthrough
+### Tools
+During this phase, attacker uses
