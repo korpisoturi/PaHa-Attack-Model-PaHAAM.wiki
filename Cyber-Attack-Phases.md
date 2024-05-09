@@ -1,7 +1,7 @@
 # Cyber attack phases
 These phases are carried out after targeting and assigning the task.
 
-**1) Planning**
+**1) [Planning](Planning-‐-phase)**
 
 The objective of the preparation is to reconnaissance the target and make a detailed operation plan.
 
