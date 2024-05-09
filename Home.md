@@ -1,11 +1,11 @@
 # Cyber attack phases
 These phases are carried out after targeting and assigning the task.
 
-**1) Preparation**
+**1) Planning**
 
 The objective of the preparation is to reconnaissance the target and make a detailed operation plan.
 
-**2) Deployment**
+**2) Preparation**
 
 The objective of the deployment is to establish the technical framework for the operation, continue reconnaissance and test and improve the operation plan.
 
