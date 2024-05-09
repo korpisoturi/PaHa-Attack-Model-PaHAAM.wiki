@@ -1,20 +1,18 @@
-Description# 
-
+# Description 
 At this phase, the attacker plans the operation in more detail based on the given task.
 The planning phase also includes reconnaissance.
 
-Objective# 
-
+# Objective
 The objective of this phase is to plan the cyber operation to be carried out as accurately as possible.
 
-Processes#
+# Processes
 * Planning process
 * Reconnaissance process
 * Situational awareness
 * Command process
 
-Activity#
+# Activity
 
-Risks for defender#
+# Risks for defender
 
-Control for defender#
+# Controls for defender
