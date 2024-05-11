@@ -5,7 +5,7 @@ These phases are carried out after targeting and assigning the task.
 
 The objective of the preparation is to reconnaissance the target and make a detailed operation plan.
 
-**2) Preparation**
+**[2) Preparation}(Preparation---phase)**
 
 The objective of the deployment is to establish the technical framework for the operation, continue reconnaissance and test and improve the operation plan.
 
