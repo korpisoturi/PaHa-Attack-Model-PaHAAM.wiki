@@ -1,3 +1,4 @@
+
 # Cyber attack phases
 These phases are carried out after targeting and assigning the task.
 
