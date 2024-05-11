@@ -1,0 +1,11 @@
+During a cyber attack, the attacker uses the following processes in his/her operations.
+
+Reconnaissance
+
+Planning
+
+Command 
+
+Situational awareness
+
+Wargaming
