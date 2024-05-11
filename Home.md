@@ -6,7 +6,7 @@ This model is an example about cyber attacker, containing military cyber unit's:
 * infrastructure
 * tools
 * tactics
-* attack phases
+* [cyber attack phases](Cyber-Attack-Phases)
 * attack methods
 * processes
 
