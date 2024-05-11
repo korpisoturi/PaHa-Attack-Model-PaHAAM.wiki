@@ -1,4 +1,4 @@
-![phases](https://drive.google.com/file/d/1may_M3O1NSmC42Zew1ZFuIjgiRy5u6KC/edit)
+![cyber_attack_phases](https://github.com/korpisoturi/PaHa-Attack-Model-/assets/24294926/e4f3afc6-0eba-4d1c-8d15-1b116a8f971a)
 # Cyber attack phases
 These phases are carried out after targeting and assigning the task.
 
