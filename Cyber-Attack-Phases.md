@@ -1,4 +1,4 @@
-![phases](https://drive.google.com/file/d/1may_M3O1NSmC42Zew1ZFuIjgiRy5u6KC/view?usp=drive_link)
+![phases](https://drive.google.com/file/d/1may_M3O1NSmC42Zew1ZFuIjgiRy5u6KC/edit)
 # Cyber attack phases
 These phases are carried out after targeting and assigning the task.
 
