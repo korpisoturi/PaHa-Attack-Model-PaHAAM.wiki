@@ -17,7 +17,7 @@ The objective of the preparation phase is to:
 3. test and develop the prepared operation plan
 4. command and start the operation
 
-**3) Penetration**
+**[3) Penetration](Penetration---phase)**
 
 The objective of the penetration phase is to gain a foothold in the target network, i.e. to achieve the ability to run commands inside the target network.
 
