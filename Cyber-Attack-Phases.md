@@ -21,7 +21,7 @@ The objective of the preparation phase is to:
 
 The objective of the penetration phase is to gain a foothold in the target network, i.e. to achieve the ability to run commands inside the target network.
 
-**4) Persistence (foothold)**
+**[4) Persistence (foothold)](Persistence---phase)**
 
 The objective of the persistence is to stabilize the foothold and ensure the maintenance of the foothold in the target network
 
