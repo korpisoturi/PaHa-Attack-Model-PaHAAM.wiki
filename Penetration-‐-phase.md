@@ -26,10 +26,29 @@ Process vectors
 
 # Processes
 * Situational awareness
-
+* Command
+* Operation planning
 
 # Tools
 
 # Risks for defender
+* penetration testing, vulnerability exploit
+* malware
+* credential theft (brute force, phising, social engineering)
+* man in the middle and decrytion
+* breaking into buildings
+* wifi attacks
+* tempest attacks
+* insider attack 
+* social engineer and information leaks
+* supply chain attack
+* malicious service provider and information leaks
 
 # Controls for defender
+* penetration testing and vulnerability management
+* security incident management
+* security training
+* CSOC
+* password policy
+* service provider monitoring
+* security clearance, background checks
