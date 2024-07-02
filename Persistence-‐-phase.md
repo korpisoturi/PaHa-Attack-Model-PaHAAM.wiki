@@ -24,8 +24,8 @@ The attacker secures a foothold and develops its functionality and reduces the p
 * Cobalt Strike
 
 # Risks for defender
-* malware
-* 
+* malware, remote management software
+* account takeover
 
 # Controls for defender
 * configuration management
