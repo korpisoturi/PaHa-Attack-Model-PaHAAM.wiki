@@ -9,7 +9,7 @@ The purpose of the planning phase is to:
 2. initiate supplementary reconnaissance
 3. prepare a preliminary operational plan
 
-**[2) Preparation](Preparation---phase)**
+**[2) Preparation](Preparation-‐-phase)**
 
 The objective of the preparation phase is to:
 1. continue reconnaissance
