@@ -25,15 +25,15 @@ The objective of the penetration phase is to gain a foothold in the target netwo
 
 The objective of the persistence is to stabilize the foothold and ensure the maintenance of the foothold in the target network
 
-**5) Movement to the target**
+**[5) Movement to the target](Movement-to-the-target-‐-phase)**
 
 The objective of the movement is to advance within the target network and acquire the ability to affect the actual target component.
 
-**6) Firing**
+**[6) Firing](Firing---phase)**
 
 The objective of the firing is to affect the target component as wanted. 
 
-**7) After attack**
+**[7) After attack](After-attack---phase)**
 
 The objective after the attack an be either:
 * withdrawal
@@ -41,6 +41,6 @@ The objective after the attack an be either:
 * take over the target
 * change of responsibility to other unit
 
-**8) Reporting**
+**[8) Reporting](Reporting---phase)**
 
 The objective of the reporting is to document the operation and provide the needed information for the stakeholders.
