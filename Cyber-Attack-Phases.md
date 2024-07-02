@@ -33,7 +33,7 @@ The objective of the movement is to advance within the target network and acquir
 
 The objective of the firing is to affect the target component as wanted. 
 
-**[7) After attack](After-attack---phase)**
+**[7) After attack](After-attack-‐-phase)**
 
 The objective after the attack an be either:
 * withdrawal
