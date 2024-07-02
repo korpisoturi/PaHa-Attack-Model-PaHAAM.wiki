@@ -41,6 +41,6 @@ The objective after the attack an be either:
 * take over the target
 * change of responsibility to other unit
 
-**[8) Reporting](Reporting---phase)**
+**[8) Reporting](Reporting-‐-phase)**
 
 The objective of the reporting is to document the operation and provide the needed information for the stakeholders.
