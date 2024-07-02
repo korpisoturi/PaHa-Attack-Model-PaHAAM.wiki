@@ -29,7 +29,7 @@ The objective of the persistence is to stabilize the foothold and ensure the mai
 
 The objective of the movement is to advance within the target network and acquire the ability to affect the actual target component.
 
-**[6) Firing](Firing---phase)**
+**[6) Firing](Firing-‐-phase)**
 
 The objective of the firing is to affect the target component as wanted. 
 
