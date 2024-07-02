@@ -5,11 +5,17 @@ At this phase, the attacker reports a completed task. The report includes the im
 The objective of this phase is to informs the management about the results of the operation and produces information for the development of own operations
 
 # Activity
+* analyzing the operation
+* writing and presenting the report
 
 # Processes
+* Situational awareness
+* Command process
 
 # Tools
+* Powerpoint
 
 # Risks for defender
-
+* -
 # Controls for defender
+* - 
