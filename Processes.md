@@ -2,7 +2,7 @@ During a cyber attack, the attacker uses the following processes in his/her oper
 
 Reconnaissance
 
-Planning
+**[Operation Planning](Operation-Planning--‐-process)**
 
 Command 
 
