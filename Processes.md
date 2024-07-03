@@ -1,5 +1,5 @@
 # Processes
-During a cyber attack, the attacker uses the following processes in his/her operations.
+During a cyber attack, the attacker uses the following processes.
 
 **[Reconnaissance](Reconnaissance--process)**
 
