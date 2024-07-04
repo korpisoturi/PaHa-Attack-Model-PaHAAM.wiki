@@ -12,6 +12,12 @@ cyber
 - enumeration
 
 OSINT 
+Targeting
+- organization
+- people
+- locations
+- technical infrastructure
+- supply chain
 
 physical
 - laptop stealing
