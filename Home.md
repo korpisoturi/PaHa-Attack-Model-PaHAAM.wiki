@@ -1,14 +1,13 @@
 # PaHa's Attack Model (PaHaAM)
 
 This model is an example about cyber attacker, containing military cyber unit's:
-* organization
-* personnel
-* infrastructure
-* tools
-* tactics
+* [organization](Organization)
+* [processes](Processes)
 * [cyber attack phases](Cyber-Attack-Phases)
 * [attack methods](Attack-methods)
-* [processes](Processes)
+* [tactics](Tactics)
+* [tools](Tools)
+
 
 The model can be used for:
 * risk workshops
