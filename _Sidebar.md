@@ -1,4 +1,4 @@
-[attack phases](attack-phases)
+[attack phases](Cyber-Attack-Phases)
 
 
 [processes](processes)
