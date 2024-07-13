@@ -2,7 +2,8 @@ cyber
 - service and vulnerability scanning, known vulnerabilities and exploits
 - penetration testing, vulnerability & exploit
 - malware, remote software installation (email, file transfer, usb memory)
-- MIM & decryption
+- man-in-the-middle (MIM or MITM)
+- decryption
 - account takeover - brute force
 - account takeover - phishing
 - account takeover - weak passwords/default passwords
@@ -12,7 +13,7 @@ cyber
 - enumeration
 
 OSINT 
-Targeting
+Targeting & reconnaissance
 - organization
 - people
 - locations
@@ -20,12 +21,13 @@ Targeting
 - supply chain
 
 physical
-- laptop stealing
+- laptop or device stealing
 - penetration to buildings
 - physical connections
-- wifi spoofing
 - network connections
 - usb memory attack
+- wifi spoofing
+- tempest attacks
 
 social engineering
 - HUMINT
