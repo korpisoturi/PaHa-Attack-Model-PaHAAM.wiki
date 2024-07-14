@@ -1,5 +1,15 @@
 # Overall
+This model focuses on a military cyber unit, but it should be remembered that the adversary can also be an economically motivated criminal group or a politically motivated terrorist group. In these cases, organizations can vary widely and may be shaped more by evolution than by design.
+## Use cases
+Cyber attacks may be used for different purposes, such as:
+1. espionage
+2. sabotage
+3. supporting operations (information operations, conventional warfare, space, etc.)
+### Espionage
 
+### Sabotage
+
+### Support for other operations
 # Command
 - targeting
 - operational requirements such as timing, desired effect, cooperation
