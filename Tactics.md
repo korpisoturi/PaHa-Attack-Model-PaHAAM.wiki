@@ -8,6 +8,7 @@
 - direction of fire
 - fire timing
 - exploitation of success
+- stop enemy movement
 
 # tactics that are sub-objectives
 - initiative
